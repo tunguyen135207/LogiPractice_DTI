@@ -8,3 +8,4 @@
 Khi đưa website lên mạng: triển khai thư mục này lên một dịch vụ chạy Node, rồi sửa `CHAT_CONFIG.endpoint`
 trong `index.html` thành địa chỉ đó và đặt `ALLOWED_ORIGIN` thành địa chỉ website của bạn.
 Không bao giờ đặt API key vào `index.html`.
+Updated Cloudflare deployment configuration.
